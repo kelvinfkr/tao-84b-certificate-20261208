@@ -10,3 +10,5 @@ This uses the same mod-four lattice proof and the same HMR and FireflySentinel t
 Take the integer X as the floor of the exponential of the indicated parameter. The definition and transfer are in the [first certificate](https://github.com/kelvinfkr/tao-84b-certificate-20261208).
 
 Kairui Feng (SII & Tongji), 8 Dec 2026. OpenAI Codex assisted with the search, verifier, independent recomputation and writing.
+
+A fresh independent audit certified both integer floors, strict margins, and rejection at the adjacent Euler parameter with saving increased by 10⁻¹¹. Run python verify_tighter.py with python-flint 0.8.0. The exported parameter input carries the same mathematical tuples as the audit input.
