@@ -36,3 +36,5 @@ gp -fq -s 128M audit_fields.gp
 ~~~
 
 [BSSZ preprint](https://arxiv.org/abs/2605.28781v1) · [Althoefer's numerical note](https://althofer.de/improved_constant_052.pdf) · [HMR §3.3.3](https://arxiv.org/abs/1901.04354) · [FireflySentinel tower and PARI certificate](https://github.com/FireflySentinel/optimization-constants-llm-experiment/tree/43663d0b4eba254c3414e62a705dbf756ddd1b34/c87-upper)
+
+The [parameter refinement](refinement/README.md) provides the stronger numerical certificates 1.99911002956 and 1.99909247608, using the same analytic transfer.
