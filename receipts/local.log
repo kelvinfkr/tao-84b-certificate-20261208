@@ -1,0 +1,7 @@
+Published masks, recomputed by enumerating squares: {(29, 17): 87, (61, 12): 226, (61, 29): 168, (109, 61): 249, (139, 91): 182, (149, 34): 39, (149, 115): 167, (151, 66): 7}
+Published mask rank: 8
+Disjoint full-rank witness set: {(181, 57): 112, (191, 38): 113, (191, 153): 123, (199, 71): 60, (211, 44): 173, (211, 82): 15, (211, 129): 175, (241, 26): 184}
+At simple root -1 mod 11: f(-1)=11, f'(-1)=14, eta(-1)=7 mod 11
+Local K/k is unramified quadratic; v_11(y^2-1)=1 at this prime; norm=121.
+FS GS boundary at t=1/4: 0; HMR refined GS polynomial at t=2/9: -65/6561
+PASS
